@@ -32,7 +32,7 @@ pipeline {
 
         stage('Run Project') {
             steps {
-                sh 'java -jar target/*.jar'
+                sh 'java -jar target/helloworld-1.0.jar'
             }
         }
     }
